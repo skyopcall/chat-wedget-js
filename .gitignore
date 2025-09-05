@@ -1,0 +1,18 @@
+#package-lock 제외
+package-lock.json
+
+# node_modules 폴더 제외
+node_modules/
+
+# 빌드 폴더 제외
+build/
+
+# 환경설정 파일 제외
+.env
+
+# OS별 임시 파일 제외
+.DS_Store
+Thumbs.db
+
+#log 파일 제외
+server/chat-logs/*
